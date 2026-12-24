@@ -1,0 +1,6 @@
+{
+  "name": "Exam Planner Agent",
+  "description": "Paste a college syllabus and exam date to get a day-by-day study plan, topic notes, quizzes, and agent-suggested revisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
